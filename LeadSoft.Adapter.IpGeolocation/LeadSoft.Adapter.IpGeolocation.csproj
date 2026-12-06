@@ -1,0 +1,69 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net10.0</TargetFramework>
+		<Company>LeadSoft® Soluções Web Ltda</Company>
+		<Authors>Lucas R. Tavares</Authors>
+		<Product>LeadSoft® IP Geolocation Adapter</Product>
+		<AssemblyVersion>10.0.0.0</AssemblyVersion>
+		<FileVersion>10.0.0.0</FileVersion>
+		<Version>10.0.0</Version>
+		<RepositoryType>git</RepositoryType>
+		<GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+		<Description>LeadSoft® IP location (geolocation) integration methods and classes, with main and backup providers.</Description>
+		<RepositoryUrl>https://github.com/LeadSoft-Solucoes-Web/leadsoft-adapter-ipgeolocation</RepositoryUrl>
+		<NeutralLanguage>en-US</NeutralLanguage>
+		<PackageIcon>LeadSoft.png</PackageIcon>
+		<PackageProjectUrl>https://www.leadsoft.inf.br/</PackageProjectUrl>
+		<ApplicationIcon>LeadSoft.ico</ApplicationIcon>
+		<SignAssembly>False</SignAssembly>
+		<Nullable>enable</Nullable>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Title>LeadSoft® IP Geolocation Integration Adapter</Title>
+		<Copyright>© LeadSoft® 2026</Copyright>
+		<PackageReadmeFile>README.md</PackageReadmeFile>
+		<EnforceCodeStyleInBuild>True</EnforceCodeStyleInBuild>
+		<AnalysisLevel>latest-all</AnalysisLevel>
+		<PackageLicenseExpression>MIT</PackageLicenseExpression>
+		<PackageRequireLicenseAcceptance>True</PackageRequireLicenseAcceptance>
+		<GenerateDocumentationFile>True</GenerateDocumentationFile>
+		<DocumentationFile>.\LeadSoft.Adapter.IpGeolocation.xml</DocumentationFile>
+	</PropertyGroup>
+
+	<PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
+		<TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+		<WarningsAsErrors />
+		<Optimize>false</Optimize>
+		<DebugType>embedded</DebugType>
+		<CheckForOverflowUnderflow>True</CheckForOverflowUnderflow>
+	</PropertyGroup>
+
+	<PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|AnyCPU'">
+		<DebugType>embedded</DebugType>
+		<Optimize>true</Optimize>
+		<CheckForOverflowUnderflow>True</CheckForOverflowUnderflow>
+	</PropertyGroup>
+
+	<ItemGroup>
+	  <None Include="..\README.md">
+	    <Pack>True</Pack>
+	    <PackagePath>\</PackagePath>
+	  </None>
+	</ItemGroup>
+
+	<ItemGroup>
+	  <PackageReference Include="LeadSoft.Common.Library" Version="10.0.5" />
+	</ItemGroup>
+
+	<ItemGroup>
+	  <InternalsVisibleTo Include="LeadSoft.IpGeolocation.Tests" />
+	</ItemGroup>
+
+	<ItemGroup>
+	  <None Update="LeadSoft.png">
+	    <Pack>True</Pack>
+	    <PackagePath>\</PackagePath>
+	  </None>
+	</ItemGroup>
+
+</Project>

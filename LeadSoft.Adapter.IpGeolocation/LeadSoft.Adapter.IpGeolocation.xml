@@ -1,0 +1,355 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>LeadSoft.Adapter.IpGeolocation</name>
+    </assembly>
+    <members>
+        <member name="T:LeadSoft.Adapter.IpGeolocation.DTOs.DTOIpApiResponse">
+            <summary>
+            Raw answer of ipapi.co.
+            </summary>
+        </member>
+        <member name="P:LeadSoft.Adapter.IpGeolocation.DTOs.DTOIpApiResponse.Ip">
+            <summary>
+            IP address that was asked.
+            </summary>
+        </member>
+        <member name="P:LeadSoft.Adapter.IpGeolocation.DTOs.DTOIpApiResponse.Error">
+            <summary>
+            True when the service refused to answer (see <see cref="P:LeadSoft.Adapter.IpGeolocation.DTOs.DTOIpApiResponse.Reason"/>).
+            </summary>
+        </member>
+        <member name="P:LeadSoft.Adapter.IpGeolocation.DTOs.DTOIpApiResponse.Reason">
+            <summary>
+            Why the service refused to answer (for example, rate limit reached).
+            </summary>
+        </member>
+        <member name="P:LeadSoft.Adapter.IpGeolocation.DTOs.DTOIpApiResponse.Reserved">
+            <summary>
+            True for private and reserved ranges, which have no location.
+            </summary>
+        </member>
+        <member name="P:LeadSoft.Adapter.IpGeolocation.DTOs.DTOIpApiResponse.City">
+            <summary>
+            City name.
+            </summary>
+        </member>
+        <member name="P:LeadSoft.Adapter.IpGeolocation.DTOs.DTOIpApiResponse.Region">
+            <summary>
+            Region (state) name.
+            </summary>
+        </member>
+        <member name="P:LeadSoft.Adapter.IpGeolocation.DTOs.DTOIpApiResponse.CountryCode">
+            <summary>
+            Country code (ISO 3166-1 alpha-2).
+            </summary>
+        </member>
+        <member name="P:LeadSoft.Adapter.IpGeolocation.DTOs.DTOIpApiResponse.CountryName">
+            <summary>
+            Country name.
+            </summary>
+        </member>
+        <member name="P:LeadSoft.Adapter.IpGeolocation.DTOs.DTOIpApiResponse.Postal">
+            <summary>
+            Postal code.
+            </summary>
+        </member>
+        <member name="P:LeadSoft.Adapter.IpGeolocation.DTOs.DTOIpApiResponse.Latitude">
+            <summary>
+            Latitude.
+            </summary>
+        </member>
+        <member name="P:LeadSoft.Adapter.IpGeolocation.DTOs.DTOIpApiResponse.Longitude">
+            <summary>
+            Longitude.
+            </summary>
+        </member>
+        <member name="P:LeadSoft.Adapter.IpGeolocation.DTOs.DTOIpApiResponse.Timezone">
+            <summary>
+            Time zone (IANA name).
+            </summary>
+        </member>
+        <member name="P:LeadSoft.Adapter.IpGeolocation.DTOs.DTOIpApiResponse.Asn">
+            <summary>
+            Autonomous system number, like "AS15169".
+            </summary>
+        </member>
+        <member name="P:LeadSoft.Adapter.IpGeolocation.DTOs.DTOIpApiResponse.Org">
+            <summary>
+            Organization that owns the network.
+            </summary>
+        </member>
+        <member name="T:LeadSoft.Adapter.IpGeolocation.DTOs.DTOIpGeo">
+            <summary>
+            Result of the lookup of an IP address.
+            </summary>
+        </member>
+        <member name="P:LeadSoft.Adapter.IpGeolocation.DTOs.DTOIpGeo.Ip">
+            <summary>
+            IP address that was looked up, normalized (IPv4 without the IPv6 mapping prefix).
+            </summary>
+        </member>
+        <member name="P:LeadSoft.Adapter.IpGeolocation.DTOs.DTOIpGeo.Status">
+            <summary>
+            Result of the lookup.
+            </summary>
+        </member>
+        <member name="P:LeadSoft.Adapter.IpGeolocation.DTOs.DTOIpGeo.Country">
+            <summary>
+            Country name.
+            </summary>
+        </member>
+        <member name="P:LeadSoft.Adapter.IpGeolocation.DTOs.DTOIpGeo.CountryCode">
+            <summary>
+            ISO 3166-1 alpha-2 country code.
+            </summary>
+        </member>
+        <member name="P:LeadSoft.Adapter.IpGeolocation.DTOs.DTOIpGeo.Region">
+            <summary>
+            Region (state).
+            </summary>
+        </member>
+        <member name="P:LeadSoft.Adapter.IpGeolocation.DTOs.DTOIpGeo.City">
+            <summary>
+            City.
+            </summary>
+        </member>
+        <member name="P:LeadSoft.Adapter.IpGeolocation.DTOs.DTOIpGeo.Zip">
+            <summary>
+            Postal code.
+            </summary>
+        </member>
+        <member name="P:LeadSoft.Adapter.IpGeolocation.DTOs.DTOIpGeo.TimeZone">
+            <summary>
+            IANA time zone.
+            </summary>
+        </member>
+        <member name="P:LeadSoft.Adapter.IpGeolocation.DTOs.DTOIpGeo.Latitude">
+            <summary>
+            Approximate latitude.
+            </summary>
+        </member>
+        <member name="P:LeadSoft.Adapter.IpGeolocation.DTOs.DTOIpGeo.Longitude">
+            <summary>
+            Approximate longitude.
+            </summary>
+        </member>
+        <member name="P:LeadSoft.Adapter.IpGeolocation.DTOs.DTOIpGeo.Organization">
+            <summary>
+            Organization that owns the address.
+            </summary>
+        </member>
+        <member name="P:LeadSoft.Adapter.IpGeolocation.DTOs.DTOIpGeo.As">
+            <summary>
+            Autonomous system (provider network), like "AS15169 Google LLC".
+            </summary>
+        </member>
+        <member name="P:LeadSoft.Adapter.IpGeolocation.DTOs.DTOIpGeo.Provider">
+            <summary>
+            Service that answered the lookup. Null for private ranges, which are never sent to a service.
+            </summary>
+        </member>
+        <member name="T:LeadSoft.Adapter.IpGeolocation.DTOs.IpGeoStatus">
+            <summary>
+            Result of the lookup of an IP address.
+            </summary>
+        </member>
+        <member name="F:LeadSoft.Adapter.IpGeolocation.DTOs.IpGeoStatus.Resolved">
+            <summary>
+            Location found.
+            </summary>
+        </member>
+        <member name="F:LeadSoft.Adapter.IpGeolocation.DTOs.IpGeoStatus.PrivateRange">
+            <summary>
+            Private, loopback, link local or reserved range: it has no location, and no service was asked.
+            </summary>
+        </member>
+        <member name="F:LeadSoft.Adapter.IpGeolocation.DTOs.IpGeoStatus.NotFound">
+            <summary>
+            The service does not know this IP.
+            </summary>
+        </member>
+        <member name="T:LeadSoft.Adapter.IpGeolocation.DTOs.DTOIpInfoResponse">
+            <summary>
+            Raw answer of ipinfo.io.
+            </summary>
+        </member>
+        <member name="P:LeadSoft.Adapter.IpGeolocation.DTOs.DTOIpInfoResponse.Ip">
+            <summary>
+            IP address that was asked.
+            </summary>
+        </member>
+        <member name="P:LeadSoft.Adapter.IpGeolocation.DTOs.DTOIpInfoResponse.Bogon">
+            <summary>
+            True for private and reserved ranges, which have no location.
+            </summary>
+        </member>
+        <member name="P:LeadSoft.Adapter.IpGeolocation.DTOs.DTOIpInfoResponse.City">
+            <summary>
+            City name.
+            </summary>
+        </member>
+        <member name="P:LeadSoft.Adapter.IpGeolocation.DTOs.DTOIpInfoResponse.Region">
+            <summary>
+            Region (state) name.
+            </summary>
+        </member>
+        <member name="P:LeadSoft.Adapter.IpGeolocation.DTOs.DTOIpInfoResponse.Country">
+            <summary>
+            Country code.
+            </summary>
+        </member>
+        <member name="P:LeadSoft.Adapter.IpGeolocation.DTOs.DTOIpInfoResponse.Loc">
+            <summary>
+            "latitude,longitude".
+            </summary>
+        </member>
+        <member name="P:LeadSoft.Adapter.IpGeolocation.DTOs.DTOIpInfoResponse.Org">
+            <summary>
+            "AS15169 Google LLC".
+            </summary>
+        </member>
+        <member name="P:LeadSoft.Adapter.IpGeolocation.DTOs.DTOIpInfoResponse.Postal">
+            <summary>
+            Postal code.
+            </summary>
+        </member>
+        <member name="P:LeadSoft.Adapter.IpGeolocation.DTOs.DTOIpInfoResponse.Timezone">
+            <summary>
+            Time zone (IANA name).
+            </summary>
+        </member>
+        <member name="T:LeadSoft.Adapter.IpGeolocation.IIpGeo">
+            <summary>
+            Provides an interface for finding where an IP address is located.
+            </summary>
+            <remarks>Implementations of this interface are expected to ask a geolocation service, with a main and a backup
+            provider. The lookup services limit how many IPs can be asked, so the caller is expected to cache the result.
+            The interface extends <see cref="T:System.IDisposable"/>, indicating that resources may need to be released after use.</remarks>
+        </member>
+        <member name="M:LeadSoft.Adapter.IpGeolocation.IIpGeo.GetLocationAsync(System.String,System.Threading.CancellationToken)">
+            <summary>
+            Asynchronously finds the location of the specified IP address.
+            </summary>
+            <param name="aIp">The IP address (IPv4 or IPv6, with or without the IPv6 mapping prefix). Cannot be null or empty.</param>
+            <param name="cancellationToken">Cancellation token. The services are called through a library that does not accept it, so it is checked before each call.</param>
+            <returns>A task that represents the asynchronous operation. The task result contains a <see cref="T:LeadSoft.Adapter.IpGeolocation.DTOs.DTOIpGeo"/>
+            object with the location. Private and reserved ranges are answered without asking any service.</returns>
+        </member>
+        <member name="T:LeadSoft.Adapter.IpGeolocation.Injection">
+            <summary>
+            Adds the IP location service to the specified <see cref="T:Microsoft.Extensions.DependencyInjection.IServiceCollection"/>.
+            </summary>
+            <remarks>This method registers the <see cref="T:LeadSoft.Adapter.IpGeolocation.IIpGeo"/> service implementation using the specified
+            lifetime. Use a singleton lifetime if the service should be shared across the entire application, or a scoped
+            lifetime if it should be unique per request.</remarks>
+        </member>
+        <member name="M:LeadSoft.Adapter.IpGeolocation.Injection.AddIpGeoApi(Microsoft.Extensions.DependencyInjection.IServiceCollection,System.Boolean,System.Action{LeadSoft.Adapter.IpGeolocation.IpGeoOptions})">
+            <summary>
+            Adds the IP location service to the specified <see cref="T:Microsoft.Extensions.DependencyInjection.IServiceCollection"/>.
+            </summary>
+            <remarks>This method registers the <see cref="T:LeadSoft.Adapter.IpGeolocation.IIpGeo"/> service implementation using the
+            specified lifetime. A provider that fails rests for a while on the whole process, whatever the lifetime.</remarks>
+            <param name="services">The <see cref="T:Microsoft.Extensions.DependencyInjection.IServiceCollection"/> to which the service will be added.</param>
+            <param name="useSingleton">A boolean value indicating whether the service should be registered as a singleton. <see langword="true"/>
+            to register the service as a singleton; otherwise, <see langword="false"/> to register it with a scoped
+            lifetime.</param>
+            <param name="configure">Optional settings: main provider and ipinfo.io token.</param>
+        </member>
+        <member name="T:LeadSoft.Adapter.IpGeolocation.IpGeo">
+            <summary>
+            IP location integration
+            </summary>
+            <summary>
+            Provides functionality to find where an IP address is located, asking a main provider and, if it fails or
+            reaches its limit, a backup one.
+            </summary>
+            <remarks>This class sends HTTP requests to ipinfo.io and ipapi.co. A provider that failed rests for a while
+            (<see cref="P:LeadSoft.Adapter.IpGeolocation.IpGeoOptions.ProviderPause"/>), shared by the whole process. Private ranges are answered without
+            any request, so they never spend the limit of the services. The result is not cached here: cache it in the caller.</remarks>
+        </member>
+        <member name="M:LeadSoft.Adapter.IpGeolocation.IpGeo.#ctor">
+            <summary>
+            Constructor
+            </summary>
+        </member>
+        <member name="M:LeadSoft.Adapter.IpGeolocation.IpGeo.#ctor(LeadSoft.Adapter.IpGeolocation.IpGeoOptions)">
+            <summary>
+            Constructor
+            </summary>
+            <param name="aOptions">Settings</param>
+        </member>
+        <member name="M:LeadSoft.Adapter.IpGeolocation.IpGeo.#ctor(System.Net.Http.HttpClient,LeadSoft.Adapter.IpGeolocation.IpGeoOptions)">
+            <summary>
+            Constructor with the client given, to be used in tests or with a preconfigured <see cref="T:System.Net.Http.HttpClient"/>.
+            </summary>
+            <param name="aClient">Http client. It is disposed with this object.</param>
+            <param name="aOptions">Settings</param>
+        </member>
+        <member name="M:LeadSoft.Adapter.IpGeolocation.IpGeo.Dispose">
+            <summary>
+            Dispose Method
+            </summary>
+        </member>
+        <member name="M:LeadSoft.Adapter.IpGeolocation.IpGeo.GetLocationAsync(System.String,System.Threading.CancellationToken)">
+            <summary>
+            Asynchronously finds the location of the specified IP address.
+            </summary>
+            <remarks>The providers are asked in order, the main one first. The first one that answers wins.</remarks>
+            <param name="aIp">The IP address (IPv4 or IPv6, with or without the IPv6 mapping prefix).</param>
+            <param name="cancellationToken">Cancellation token, checked before each call.</param>
+            <returns>A task representing the asynchronous operation. The task result contains a <see cref="T:LeadSoft.Adapter.IpGeolocation.DTOs.DTOIpGeo"/>
+            object with the location.</returns>
+            <exception cref="T:LeadSoft.Common.Library.Exceptions.BadRequestAppException">Thrown if <paramref name="aIp"/> is empty or is not an IP address.</exception>
+            <exception cref="T:LeadSoft.Common.Library.Exceptions.AppException">Thrown when no provider could answer (limit reached or failure): try again later.</exception>
+        </member>
+        <member name="M:LeadSoft.Adapter.IpGeolocation.IpGeo.ResetPauses">
+            <summary>
+            IP address as it is compared and cached: trimmed, lower case, and IPv4 without the IPv6 mapping prefix.
+            </summary>
+            <summary>
+            Forgets every provider pause (used by tests, since the pause is shared by the process).
+            </summary>
+        </member>
+        <member name="M:LeadSoft.Adapter.IpGeolocation.IpGeo.IsPrivate(System.Net.IPAddress)">
+            <summary>
+            Private, loopback, link local and reserved addresses have no location.
+            </summary>
+        </member>
+        <member name="T:LeadSoft.Adapter.IpGeolocation.IpGeoProvider">
+            <summary>
+            IP location providers.
+            </summary>
+        </member>
+        <member name="F:LeadSoft.Adapter.IpGeolocation.IpGeoProvider.IpInfo">
+            <summary>
+            ipinfo.io
+            </summary>
+        </member>
+        <member name="F:LeadSoft.Adapter.IpGeolocation.IpGeoProvider.IpApi">
+            <summary>
+            ipapi.co
+            </summary>
+        </member>
+        <member name="T:LeadSoft.Adapter.IpGeolocation.IpGeoOptions">
+            <summary>
+            IP location settings.
+            </summary>
+        </member>
+        <member name="P:LeadSoft.Adapter.IpGeolocation.IpGeoOptions.Provider">
+            <summary>
+            Main provider. The other one is the backup. Default: ipinfo.io.
+            </summary>
+        </member>
+        <member name="P:LeadSoft.Adapter.IpGeolocation.IpGeoOptions.IpInfoToken">
+            <summary>
+            ipinfo.io token. Optional: without it, the limit of the service is lower.
+            </summary>
+        </member>
+        <member name="P:LeadSoft.Adapter.IpGeolocation.IpGeoOptions.ProviderPause">
+            <summary>
+            How long a provider that failed or reached its limit is left aside. Default: 2 minutes.
+            </summary>
+        </member>
+    </members>
+</doc>
